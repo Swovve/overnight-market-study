@@ -97,14 +97,19 @@ Commit the code and these files in `selection/`:
 
 | File | What it is |
 | --- | --- |
-| `registered_symbols.csv` | The 100 stocks and 20 ETFs with their ranks. The study reads this file. |
+| `registered_symbols.csv` | The 100 stocks and 20 ETFs with their ranks and September 2026 overnight dollar volume. The study reads this file. |
 | `overrides.csv` | The hand corrections to security type, with reasons |
 | `selection_meta.json` | When and how the lists were built, with SHA-256 hashes of the list files |
 
-`stocks_100.csv`, `etfs_20.csv` and `ranked_all.csv` stay out of git for now
-because they carry dollar volumes and prices computed from licensed data.
-Their hashes are in `selection_meta.json`, so they can be published later
-and shown to be unchanged. If the lists are ever rebuilt, run
+Dollar volumes in `registered_symbols.csv` are computed from Blue Ocean ATS
+data. Source: Databento, Blue Ocean ATS (OCEA.MEMOIR). They are published as
+a one-time static list with Databento's permission, given by email on
+November 29, 2026.
+
+`stocks_100.csv`, `etfs_20.csv` and `ranked_all.csv` stay out of git: they
+also carry prices from a second feed and the ranking of every other symbol,
+which that permission does not cover. Their hashes are in
+`selection_meta.json`. If the lists are ever rebuilt, run
 `python select_symbols.py --registered-only` to refresh the public file.
 
 The `data/` and `results/` folders are ignored by git: `data/` holds

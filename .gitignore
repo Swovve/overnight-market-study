@@ -5,9 +5,9 @@ data/
 # before publishing any of these, then remove this line if it allows it.
 results/
 
-# Selection files that carry figures computed from licensed data (dollar
-# volume, prices). The public list is selection/registered_symbols.csv.
-# Remove these lines if the data vendor confirms they may be published.
+# Selection files that carry prices or the full ranking of every symbol.
+# The public list is selection/registered_symbols.csv, which has each study
+# symbol's rank and dollar volume. Permission to publish covers that list only.
 selection/stocks_100.csv
 selection/etfs_20.csv
 selection/ranked_all.csv

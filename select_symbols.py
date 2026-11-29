@@ -281,13 +281,16 @@ def sha256(path: Path) -> str:
 
 
 REGISTERED_FILE = "registered_symbols.csv"
-REGISTERED_COLUMNS = ["group", "rank", "symbol", "dot_symbol", "name", "security_class"]
+REGISTERED_COLUMNS = ["group", "rank", "symbol", "dot_symbol", "name", "security_class", "dollar_volume"]
 
 
 def registered_table(stocks: pd.DataFrame, etfs: pd.DataFrame) -> pd.DataFrame:
-    """The public form of the frozen lists: who is in the study and at what rank.
+    """The public form of the frozen lists: who is in the study, at what rank,
+    and the September 2026 overnight dollar volume that set the rank.
 
-    It leaves out dollar volume and price, which are computed from licensed data.
+    Dollar volume is computed from Blue Ocean ATS data and published as a
+    one-time static list with the vendor's permission (Source: Databento, Blue
+    Ocean ATS, OCEA.MEMOIR). Price, which comes from a different feed, is left out.
     """
     stocks, etfs = stocks.copy(), etfs.copy()
     stocks["group"], etfs["group"] = "stock", "etf"

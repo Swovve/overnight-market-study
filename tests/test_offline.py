@@ -262,10 +262,11 @@ def test_selection_then_quote_end_to_end(workspace, monkeypatch, capsys):
     assert stocks["dollar_volume"].is_monotonic_decreasing
     assert (tmp_path / "selection" / "selection_meta.json").exists()
 
-    # The public list names the same 120 symbols and carries no licensed figures.
+    # The public list names the same 120 symbols with the volume that ranked them, and no prices.
     registered = pd.read_csv(tmp_path / "selection" / "registered_symbols.csv")
     assert list(registered.columns) == select_symbols.REGISTERED_COLUMNS
-    assert not {"dollar_volume", "price"} & set(registered.columns)
+    assert "price" not in registered.columns
+    assert registered.loc[registered["group"] == "stock", "dollar_volume"].tolist() == stocks["dollar_volume"].tolist()
     assert registered.loc[registered["group"] == "stock", "symbol"].tolist() == stocks["symbol"].tolist()
     assert registered.loc[registered["group"] == "etf", "symbol"].tolist() == etfs["symbol"].tolist()
     meta = json.loads((tmp_path / "selection" / "selection_meta.json").read_text())
