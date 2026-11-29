@@ -306,7 +306,7 @@ def test_requests_cover_both_days_and_the_untreated_hour():
     assert all(r.start.hour == 20 and r.end.hour == 4 for r in overnight)
     assert sd.regular_days([session]) == [date(2026, 9, 22), date(2026, 9, 23)]
     post = sd.overnight_requests(session, "post")
-    assert {r.dataset for r in post} >= {"OCEA.MEMOIR", "XNAS.ITCH", "ARCX.PILLAR"}
+    assert {r.dataset for r in post} == {"OCEA.MEMOIR", "XNAS.ITCH"}
     assert [r.start.hour for r in post if r.dataset == "XNAS.ITCH"] == [21, 21]
 
 

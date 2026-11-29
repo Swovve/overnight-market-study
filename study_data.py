@@ -22,13 +22,15 @@ TRADES = "trades"
 BARS = "ohlcv-1m"
 LEAD_IN = timedelta(minutes=5)  # quotes fetched before the open so the opening state is known
 
-# Venues whose quotes make up "the best displayed quote a trader could reach".
-# Before launch only Blue Ocean trades overnight. The post-launch list is the
-# exchanges that announced an overnight session; confirm each feed carries it
-# after December 6 and log an amendment if one does not.
+# Venues whose quotes make up the primary overnight spread: the best displayed
+# quote across the venues in the data. Before launch only Blue Ocean trades
+# overnight. After launch it is Blue Ocean plus Nasdaq's Night Session: the
+# data vendor confirmed on November 29, 2026 that Nasdaq is the only exchange
+# whose overnight session it sells as historical data at launch. The overnight
+# sessions on NYSE Arca, Cboe EDGX, MEMX and 24X are therefore not included.
 OVERNIGHT_VENUES = {
     "pre": [BLUE_OCEAN],
-    "post": [BLUE_OCEAN, "XNAS.ITCH", "ARCX.PILLAR", "EDGX.PITCH", "MEMX.MEMOIR"],
+    "post": [BLUE_OCEAN, "XNAS.ITCH"],
 }
 PHASE_OF_WINDOW = {"pilot": "pre", "pre": "pre", "settle": "post", "post": "post", "confirm": "post"}
 NEEDS_REGISTRATION = {"pre", "settle", "post", "confirm"}
