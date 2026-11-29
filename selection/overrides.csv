@@ -1,0 +1,9 @@
+symbol,security_class,reason
+TSM,adr,American depositary shares; directory name omits it
+ASML,adr,New York registry shares of a foreign issuer; treated as an ADR
+NEM,common,U.S. common stock; directory name omits it
+NVO,adr,ADR; directory name says common stock
+UMC,adr,ADR; directory name says common stock
+STM,adr,foreign issuer with home listings in Paris and Milan
+TSEM,adr,foreign issuer with a home listing in Tel Aviv
+GOOG,other,second share class of Alphabet; GOOGL kept as the higher-volume class

@@ -1,0 +1,7 @@
+databento>=0.90
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+pyarrow>=15
+requests>=2.31
+pytest>=8

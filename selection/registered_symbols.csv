@@ -1,0 +1,121 @@
+group,rank,symbol,dot_symbol,name,security_class
+stock,1,MU,MU,"Micron Technology, Inc. - Common Stock",common
+stock,2,SNDK,SNDK,Sandisk Corporation - Common Stock When-Issued,common
+stock,3,INTC,INTC,Intel Corporation - Common Stock,common
+stock,4,NVDA,NVDA,NVIDIA Corporation - Common Stock,common
+stock,5,TSLA,TSLA,"Tesla, Inc.  - Common Stock",common
+stock,6,MSTR,MSTR,Strategy Inc - Class A Common Stock,common
+stock,7,AMD,AMD,"Advanced Micro Devices, Inc. - Common Stock",common
+stock,8,META,META,"Meta Platforms, Inc. - Class A Common Stock",common
+stock,9,SPCX,SPCX,Space Exploration Technologies Corp. - Class A Common Stock,common
+stock,10,GOOGL,GOOGL,Alphabet Inc. - Class A Common Stock,common
+stock,11,AVGO,AVGO,Broadcom Inc. - Common Stock,common
+stock,12,MRVL,MRVL,"Marvell Technology, Inc. - Common Stock",common
+stock,13,NBIS,NBIS,Nebius Group N.V. - Class A Ordinary Shares,common
+stock,14,BE,BE,Bloom Energy Corporation Class A Common Stock,common
+stock,15,ORCL,ORCL,Oracle Corporation Common Stock,common
+stock,16,CRCL,CRCL,"Circle Internet Group, Inc. Class A Common Stock",common
+stock,17,LITE,LITE,Lumentum Holdings Inc. - Common Stock,common
+stock,18,AAPL,AAPL,Apple Inc. - Common Stock,common
+stock,19,DELL,DELL,Dell Technologies Inc. Class C Common Stock ,common
+stock,20,AMZN,AMZN,"Amazon.com, Inc. - Common Stock",common
+stock,21,MSFT,MSFT,Microsoft Corporation - Common Stock,common
+stock,22,HOOD,HOOD,"Robinhood Markets, Inc. - Class A Common Stock",common
+stock,23,RKLB,RKLB,Rocket Lab Corporation - Common Stock,common
+stock,24,CRWV,CRWV,"CoreWeave, Inc. - Class A Common Stock",common
+stock,25,IREN,IREN,IREN Limited - Ordinary Shares,common
+stock,26,COIN,COIN,"Coinbase Global, Inc. - Class A Common Stock",common
+stock,27,IONQ,IONQ,"IonQ, Inc. Common Stock",common
+stock,28,COHR,COHR,Coherent Corp. Common Stock,common
+stock,29,CRDO,CRDO,Credo Technology Group Holding Ltd - Ordinary Shares,common
+stock,30,PLTR,PLTR,Palantir Technologies Inc. - Class A Common Stock,common
+stock,31,AMAT,AMAT,"Applied Materials, Inc. - Common Stock",common
+stock,32,AAOI,AAOI,"Applied Optoelectronics, Inc. - Common Stock",common
+stock,33,BMNR,BMNR,"BitMine Immersion Technologies, Inc. Common Stock",common
+stock,34,WDC,WDC,Western Digital Corporation - Common Stock,common
+stock,35,MRNA,MRNA,"Moderna, Inc. - Common Stock",common
+stock,36,AXTI,AXTI,AXT Inc - Common Stock,common
+stock,37,QCOM,QCOM,QUALCOMM Incorporated - Common Stock,common
+stock,38,GLW,GLW,Corning Incorporated Common Stock,common
+stock,39,ALAB,ALAB,"Astera Labs, Inc. - Common Stock",common
+stock,40,CBRS,CBRS,Cerebras Systems Inc. - Class A Common Stock,common
+stock,41,SMCI,SMCI,"Super Micro Computer, Inc. - Common Stock",common
+stock,42,NEM,NEM,Newmont Corporation,common
+stock,43,STX,STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),common
+stock,44,CRWD,CRWD,"CrowdStrike Holdings, Inc. - Class A Common Stock",common
+stock,45,LRCX,LRCX,Lam Research Corporation - Common Stock,common
+stock,46,NOW,NOW,"ServiceNow, Inc. Common Stock",common
+stock,47,VRT,VRT,"Vertiv Holdings, LLC Class A Common Stock",common
+stock,48,SNOW,SNOW,Snowflake Inc. Common Stock,common
+stock,49,KLAC,KLAC,KLA Corporation  - Common Stock,common
+stock,50,GRML,GRML,Greenland Mines Ltd - Common Stock,common
+stock,51,USDE,USDE,StablecoinX Inc. - Class A Common Stock,common
+stock,52,ASTS,ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",common
+stock,53,PANW,PANW,"Palo Alto Networks, Inc. - Common Stock",common
+stock,54,APP,APP,Applovin Corporation - Class A Common Stock,common
+stock,55,AEHR,AEHR,Aehr Test Systems - Common Stock,common
+stock,56,NFLX,NFLX,"Netflix, Inc. - Common Stock",common
+stock,57,VST,VST,Vistra Corp. Common Stock,common
+stock,58,GEV,GEV,GE Vernova Inc. Common Stock,common
+stock,59,LLY,LLY,Eli Lilly and Company Common Stock,common
+stock,60,CRM,CRM,"Salesforce, Inc. Common Stock",common
+stock,61,ADBE,ADBE,Adobe Inc. - Common Stock,common
+stock,62,CIEN,CIEN,Ciena Corporation Common Stock,common
+stock,63,MCD,MCD,McDonald's Corporation Common Stock,common
+stock,64,OKLO,OKLO,Oklo Inc. Class A common stock,common
+stock,65,GLND,GLND,Greenland Energy Company - Common Stock,common
+stock,66,HPE,HPE,Hewlett Packard Enterprise Company Common Stock,common
+stock,67,UBER,UBER,"Uber Technologies, Inc. Common Stock",common
+stock,68,ASST,ASST,"Strive, Inc. - Class A Common Stock",common
+stock,69,BRK B,BRK.B,Berkshire Hathaway Inc. New Common Stock,common
+stock,70,NKE,NKE,"Nike, Inc. Common Stock",common
+stock,71,COST,COST,Costco Wholesale Corporation - Common Stock,common
+stock,72,CAT,CAT,"Caterpillar, Inc. Common Stock",common
+stock,73,TER,TER,"Teradyne, Inc. - Common Stock",common
+stock,74,TEM,TEM,"Tempus AI, Inc. - Class A Common Stock",common
+stock,75,LULU,LULU,lululemon athletica inc. - Common Stock,common
+stock,76,PURR,PURR,Hyperliquid Strategies Inc - Common Stock,common
+stock,77,IBM,IBM,International Business Machines Corporation Common Stock,common
+stock,78,APLD,APLD,Applied Digital Corporation - Common Stock,common
+stock,79,KO,KO,Coca-Cola Company (The) Common Stock,common
+stock,80,SOFI,SOFI,"SoFi Technologies, Inc.  - Common Stock",common
+stock,81,BA,BA,Boeing Company (The) Common Stock,common
+stock,82,AVAV,AVAV,"AeroVironment, Inc. - Common Stock",common
+stock,83,WMT,WMT,Walmart Inc. - Common Stock,common
+stock,84,MDB,MDB,"MongoDB, Inc. - Class A Common Stock",common
+stock,85,GS,GS,"Goldman Sachs Group, Inc. (The) Common Stock",common
+stock,86,SHOP,SHOP,Shopify Inc. - Class A Subordinate Voting Shares,common
+stock,87,RGTI,RGTI,"Rigetti Computing, Inc.  - Common stock",common
+stock,88,ADI,ADI,"Analog Devices, Inc. - Common Stock",common
+stock,89,QBTS,QBTS,D-Wave Quantum Inc. - Common Stock,common
+stock,90,TXN,TXN,Texas Instruments Incorporated - Common Stock,common
+stock,91,XOM,XOM,ExxonMobil Holdings Corporation Common Stock,common
+stock,92,SNPS,SNPS,"Synopsys, Inc. - Common Stock",common
+stock,93,NET,NET,"Cloudflare, Inc. Class A Common Stock",common
+stock,94,MPWR,MPWR,"Monolithic Power Systems, Inc. - Common Stock",common
+stock,95,NVTS,NVTS,Navitas Semiconductor Corporation - Common Stock,common
+stock,96,CVX,CVX,Chevron Corporation Common Stock,common
+stock,97,OXY,OXY,Occidental Petroleum Corporation Common Stock,common
+stock,98,MARA,MARA,"MARA Holdings, Inc. - Common Stock",common
+stock,99,CLS,CLS,"Celestica, Inc. Common Stock",common
+stock,100,CIFR,CIFR,Cipher Digital Inc. - Common Stock,common
+etf,1,SOXL,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf
+etf,2,QQQ,QQQ,"Invesco QQQ Trust, Series 1",etf
+etf,3,SOXS,SOXS,Direxion Daily Semiconductor Bear 3X ETF,etf
+etf,4,TQQQ,TQQQ,ProShares UltraPro QQQ,etf
+etf,5,SPY,SPY,State Street SPDR S&P 500 ETF Trust,etf
+etf,6,EWY,EWY,iShares MSCI South Korea ETF,etf
+etf,7,KORU,KORU,Direxion Daily South Korea Bull 3X ETF,etf
+etf,8,DRAM,DRAM,Roundhill Memory ETF,etf
+etf,9,SQQQ,SQQQ,ProShares UltraPro Short QQQ,etf
+etf,10,SOXX,SOXX,iShares PHLX SOX Semiconductor Sector Index Fund,etf
+etf,11,GLD,GLD,SPDR Gold Shares,etf
+etf,12,IBIT,IBIT,iShares Bitcoin Trust ETF,etf
+etf,13,SLV,SLV,iShares Silver Trust,etf
+etf,14,USO,USO,United States Oil Fund,etf
+etf,15,MUU,MUU,Direxion Daily MU Bull 2X ETF,etf
+etf,16,IWM,IWM,iShares Russell 2000 Index Fund,etf
+etf,17,SNXX,SNXX,Tradr 2X Long SNDK Daily ETF,etf
+etf,18,VOO,VOO,Vanguard S&P 500 ETF,etf
+etf,19,QQQM,QQQM,Invesco NASDAQ 100 ETF,etf
+etf,20,ETHA,ETHA,iShares Ethereum Trust ETF,etf

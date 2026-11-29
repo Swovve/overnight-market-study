@@ -1,0 +1,27 @@
+# Purchased market data and reference downloads: never commit
+data/
+
+# Panels and results built from purchased data. Check the data licence
+# before publishing any of these, then remove this line if it allows it.
+results/
+
+# Selection files that carry figures computed from licensed data (dollar
+# volume, prices). The public list is selection/registered_symbols.csv.
+# Remove these lines if the data vendor confirms they may be published.
+selection/stocks_100.csv
+selection/etfs_20.csv
+selection/ranked_all.csv
+selection/cost_quote.json
+
+# Secrets
+.env
+*.key
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# macOS
+.DS_Store
