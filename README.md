@@ -16,9 +16,10 @@ pre-registration document; this repository holds the code it refers to.
 | `build_panel.py` | Builds the stock-night panel for a window | Yes, capped, only with `--buy` |
 | `stats.py` | Clustered regression, Holm adjustment, paired test, bootstrap | No |
 | `analyze.py` | Runs H1 to H3 and the pre-specified checks, writes the report | No |
+| `earnings_dates.py` | Builds the list of earnings nights from SEC filing times | No |
 | `pilot.py` | Runs everything on one September night to prove it works | About a dollar, capped |
 | `compare_benchmarks.py` | Compares two daytime quote sources on the pilot day | Cents, capped |
-| `tests/` | 60 checks on made-up data with known answers | No |
+| `tests/` | 73 checks on made-up data with known answers | No |
 
 ## One-time setup (Mac)
 
@@ -69,8 +70,14 @@ window, which the plan keeps out of every test.
 python build_panel.py --window pre          # shows the price
 python build_panel.py --window pre --buy
 python build_panel.py --window post --buy
+python earnings_dates.py --email you@example.com   # earnings nights, from SEC filings
 python analyze.py                           # primary results and checks
 ```
+
+`earnings_dates.py` reads public filing times only and is free. It prints any
+stock with no earnings filing in the range. Those are usually foreign
+companies that report on Form 6-K: add their release times to
+`earnings_manual.csv` and run it again.
 
 Only after the primary results are written up:
 
@@ -87,8 +94,9 @@ Every download prints its price first and refuses to run above `--max-cost`.
 | --- | --- | --- |
 | `overrides.csv` | symbol, security_class, reason | Corrections to the directory's security type |
 | `corporate_actions.csv` | symbol, trade_date, reason | Split dates; return measures are dropped on these stock-days |
-| `earnings_dates.csv` | symbol, trade_date | Earnings nights, for the exclusion check |
+| `earnings_manual.csv` | symbol, released_et, link | Release times for companies with no Form 8-K, written like `2026-11-04 16:05` (Eastern) |
 
+`earnings_dates.csv` is written by `earnings_dates.py`; do not edit it by hand.
 Symbols use the dot style (`BRK.B`) in the last two files.
 
 ## What to commit
