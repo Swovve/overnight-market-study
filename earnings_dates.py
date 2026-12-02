@@ -48,6 +48,14 @@ COLUMNS = ["symbol", "trade_date", "accepted_et", "source", "reference", "note"]
 EDGAR_OPENS, EDGAR_CLOSES = time(6, 0), time(22, 0)
 
 
+def valid_email(text: str | None) -> bool:
+    """A plain shape check, enough to catch a blank or a placeholder left in."""
+    if not text or " " in text or text.count("@") != 1:
+        return False
+    name, domain = text.split("@")
+    return bool(name) and "." in domain and not domain.startswith(".") and not domain.endswith(".")
+
+
 def trade_date_for(moment: datetime) -> date:
     """First trading day whose 4:00 p.m. ET close is at or after `moment`."""
     local = moment.astimezone(ET)
@@ -74,6 +82,10 @@ def get_json(url: str, email: str) -> dict:
     import requests
 
     response = requests.get(url, headers={"User-Agent": f"overnight-market-study {email}"}, timeout=60)
+    if response.status_code == 403:
+        sys.exit(f"The SEC refused the request (403) for {url}\n"
+                 "It does this when the contact email is missing or not a real address, or when\n"
+                 "requests arrive too fast. Check the email after --email and try again in a few minutes.")
     response.raise_for_status()
     clock.sleep(PAUSE_SECONDS)
     return response.json()
@@ -161,8 +173,9 @@ def main() -> None:
     parser.add_argument("--start", type=date.fromisoformat, default=WINDOWS["pre"][0])
     parser.add_argument("--end", type=date.fromisoformat, default=min(date.today(), WINDOWS["confirm"][1]))
     args = parser.parse_args()
-    if not args.email:
-        sys.exit("Add --email you@example.com. The SEC blocks requests that carry no contact.")
+    if not valid_email(args.email):
+        sys.exit("Add your real email after --email, like --email jane@gmail.com. "
+                 "The SEC blocks requests that carry no contact address.")
 
     symbols = sd.load_symbols()
     stocks = symbols.loc[symbols["group"] == "stock", "dot_symbol"].tolist()

@@ -38,6 +38,14 @@ def test_acceptance_stamp_is_read_as_utc_in_winter_and_summer():
     assert summer.strftime("%H:%M") == "16:30"                             # UTC-4
 
 
+@pytest.mark.parametrize("text, ok", [
+    ("jane@gmail.com", True), ("a.b@school.edu", True),
+    ("YOUR_EMAIL", False), ("", False), (None, False), ("jane@gmail", False), ("jane doe@gmail.com", False),
+])
+def test_placeholder_or_blank_email_is_caught_before_any_request(text, ok):
+    assert ed.valid_email(text) is ok
+
+
 def test_share_class_symbols_use_the_sec_spelling():
     assert ed.sec_ticker("BRK.B") == "BRK-B"
     assert ed.sec_ticker("aapl") == "AAPL"

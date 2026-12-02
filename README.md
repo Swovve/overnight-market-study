@@ -19,7 +19,7 @@ pre-registration document; this repository holds the code it refers to.
 | `earnings_dates.py` | Builds the list of earnings nights from SEC filing times | No |
 | `pilot.py` | Runs everything on one September night to prove it works | About a dollar, capped |
 | `compare_benchmarks.py` | Compares two daytime quote sources on the pilot day | Cents, capped |
-| `tests/` | 73 checks on made-up data with known answers | No |
+| `tests/` | 80 checks on made-up data with known answers | No |
 
 ## One-time setup (Mac)
 
