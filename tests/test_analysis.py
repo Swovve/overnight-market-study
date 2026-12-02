@@ -226,6 +226,15 @@ def test_real_effects_are_recovered_and_confirmed():
     assert res["H3"]["pre_slope"] == pytest.approx(-0.40, abs=0.08)
 
 
+def test_h3_has_no_reading_when_there_was_no_reversal_before_launch():
+    # Overnight moves continued before launch (slope +0.2) and continued more after (+0.6).
+    # The interaction is large and positive, but it is not "less reversal".
+    pre, post = simulate_panel(slope_pre=0.2, slope_post=0.6)
+    h3 = analyze.run_all(pre, post, None, flat_vix(pre, post))["primary"]["H3"]
+    assert h3["coef"] == pytest.approx(0.40, abs=0.08) and h3["pre_slope"] > 0
+    assert h3["verdict"] == "not testable" and "no reversal" in h3["note"]
+
+
 def test_no_effect_is_not_confirmed():
     pre, post = simulate_panel()
     res = analyze.run_all(pre, post, None, flat_vix(pre, post))

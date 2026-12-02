@@ -199,6 +199,12 @@ def run_family(panel: pd.DataFrame, post_col: str = "post") -> dict:
         res["p_holm"] = adjusted[name]
         res["verdict"] = verdict(res.get("coef", np.nan), adjusted[name], sign, effect)
         out[name] = res
+    # H3 asks whether reversal shrank. With no reversal before launch (a pre-launch
+    # slope at or above zero) there is nothing to shrink, so the test has no reading.
+    pre_slope = h3.get("pre_slope", np.nan)
+    if np.isfinite(pre_slope) and pre_slope >= 0:
+        h3["verdict"] = "not testable"
+        h3["note"] = "pre-launch slope is not negative, so there is no reversal to reduce"
     return out
 
 
